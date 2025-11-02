@@ -1,0 +1,22 @@
+verbs = verbs.concat([
+    'scream',
+    'kill',
+    'destroy',
+    'conquer',
+    'devour',
+    'crush',
+    'punch',
+    'slap',
+    'choke',
+    'jump',
+    'run',
+    'code',
+    'bake',
+    'dance',
+    'fight',
+    'sleep',
+    'eat',
+    'drink',
+    'fly',
+    'swim'
+]);
